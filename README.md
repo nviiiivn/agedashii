@@ -20,6 +20,10 @@ agedashii_tofu/       Tofu — the whole dashboard, every surface on one home
 |---|---|---|
 | ![Moto trip planner with the offline map](docs/screens/moto-trips.png) | ![The theme picker in Moto's settings](docs/screens/moto-themes.png) | ![EatZen's sodium log](docs/screens/foodzen-eatzen.png) |
 
+| Tofu: home | Tofu: feeds | Watudo: settings |
+|---|---|---|
+| ![Tofu's home surface: machines, weather, music](docs/screens/tofu-home.png) | ![The Feeds tab in Tofu's tools](docs/screens/tofu-feeds.png) | ![Watudo's settings: server, navigation, theme](docs/screens/watudo-settings.png) |
+
 The native Kotlin rewrite of the XNAV page, with ride telemetry, is
 [agedashii-navi](https://github.com/nviiiivn/agedashii-navi).
 
