@@ -16,6 +16,13 @@ apps/
 agedashii_tofu/       Tofu — the whole dashboard, every surface on one home
 ```
 
+| Moto: plan a route | Moto: themes | Foodzen: EatZen |
+|---|---|---|
+| ![Moto trip planner with the offline map](docs/screens/moto-trips.png) | ![The theme picker in Moto's settings](docs/screens/moto-themes.png) | ![EatZen's sodium log](docs/screens/foodzen-eatzen.png) |
+
+The native Kotlin rewrite of the XNAV page, with ride telemetry, is
+[agedashii-navi](https://github.com/nviiiivn/agedashii-navi).
+
 Qi does not import Washi: a theme has no opinion about cards, and a card
 cannot be drawn without a theme, so the arrow points one way. The three
 apps do not import each other, and none of them imports Tofu. Both rules
